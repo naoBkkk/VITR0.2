@@ -1,0 +1,2933 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 130 | Scripts: 46 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.LoginGui
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["Name"] = [[LoginGui]];
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- StarterGui.LoginGui.MainFrame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 2;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(145, 145, 145);
+G2L["2"]["Size"] = UDim2.new(0, 605, 0, 360);
+G2L["2"]["Position"] = UDim2.new(0.41927, 0, 0.4609, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["Name"] = [[MainFrame]];
+G2L["2"]["BackgroundTransparency"] = 1;
+
+
+-- StarterGui.LoginGui.MainFrame.LocalScript
+G2L["3"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.LocalScript
+G2L["4"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame
+G2L["5"] = Instance.new("Frame", G2L["2"]);
+G2L["5"]["Visible"] = false;
+G2L["5"]["BorderSizePixel"] = 0;
+G2L["5"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5"]["Size"] = UDim2.new(0, 421, 0, 298);
+G2L["5"]["Position"] = UDim2.new(-0.69587, 0, 0.06944, 0);
+G2L["5"]["BorderColor3"] = Color3.fromRGB(18, 74, 255);
+G2L["5"]["Name"] = [[TargetFrame]];
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextLabel
+G2L["6"] = Instance.new("TextLabel", G2L["5"]);
+G2L["6"]["BorderSizePixel"] = 2;
+G2L["6"]["TextSize"] = 30;
+G2L["6"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["6"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["6"]["Size"] = UDim2.new(0, 408, 0, 29);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(68, 93, 255);
+G2L["6"]["Text"] = [[Erik C]];
+G2L["6"]["Position"] = UDim2.new(0.01425, 0, 0.0302, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton
+G2L["7"] = Instance.new("TextButton", G2L["5"]);
+G2L["7"]["BorderSizePixel"] = 2;
+G2L["7"]["TextSize"] = 29;
+G2L["7"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["7"]["Size"] = UDim2.new(0, 194, 0, 27);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(68, 93, 255);
+G2L["7"]["Text"] = [[Erik C decal spam]];
+G2L["7"]["Position"] = UDim2.new(0.038, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+G2L["8"] = Instance.new("LocalScript", G2L["7"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton
+G2L["9"] = Instance.new("TextButton", G2L["5"]);
+G2L["9"]["BorderSizePixel"] = 2;
+G2L["9"]["TextSize"] = 30;
+G2L["9"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["9"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["9"]["Size"] = UDim2.new(0, 169, 0, 27);
+G2L["9"]["BorderColor3"] = Color3.fromRGB(68, 93, 255);
+G2L["9"]["Text"] = [[Erik C Skybox]];
+G2L["9"]["Position"] = UDim2.new(0.53207, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+G2L["a"] = Instance.new("LocalScript", G2L["9"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton
+G2L["b"] = Instance.new("TextButton", G2L["5"]);
+G2L["b"]["BorderSizePixel"] = 2;
+G2L["b"]["TextSize"] = 30;
+G2L["b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["b"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["b"]["Size"] = UDim2.new(0, 174, 0, 27);
+G2L["b"]["BorderColor3"] = Color3.fromRGB(68, 93, 255);
+G2L["b"]["Text"] = [[Erik C Particles]];
+G2L["b"]["Position"] = UDim2.new(0.038, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+G2L["c"] = Instance.new("LocalScript", G2L["b"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton
+G2L["d"] = Instance.new("TextButton", G2L["5"]);
+G2L["d"]["BorderSizePixel"] = 2;
+G2L["d"]["TextSize"] = 30;
+G2L["d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["d"]["Size"] = UDim2.new(0, 217, 0, 27);
+G2L["d"]["BorderColor3"] = Color3.fromRGB(68, 93, 255);
+G2L["d"]["Text"] = [[Erik C classic theme]];
+G2L["d"]["Position"] = UDim2.new(0.46793, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+G2L["e"] = Instance.new("LocalScript", G2L["d"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2
+G2L["f"] = Instance.new("Frame", G2L["2"]);
+G2L["f"]["Visible"] = false;
+G2L["f"]["BorderSizePixel"] = 2;
+G2L["f"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["f"]["Size"] = UDim2.new(0, 421, 0, 298);
+G2L["f"]["Position"] = UDim2.new(-0.69587, 0, 0.06944, 0);
+G2L["f"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["f"]["Name"] = [[TargetFrame2]];
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextLabel
+G2L["10"] = Instance.new("TextLabel", G2L["f"]);
+G2L["10"]["BorderSizePixel"] = 2;
+G2L["10"]["TextSize"] = 41;
+G2L["10"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["10"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["10"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["10"]["Size"] = UDim2.new(0, 421, 0, 38);
+G2L["10"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["10"]["Text"] = [[g00byd0lan]];
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton
+G2L["11"] = Instance.new("TextButton", G2L["f"]);
+G2L["11"]["BorderSizePixel"] = 2;
+G2L["11"]["TextSize"] = 29;
+G2L["11"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["11"]["Size"] = UDim2.new(0, 194, 0, 27);
+G2L["11"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["11"]["Text"] = [[g00by decal spam]];
+G2L["11"]["Position"] = UDim2.new(0.038, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+G2L["12"] = Instance.new("LocalScript", G2L["11"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton
+G2L["13"] = Instance.new("TextButton", G2L["f"]);
+G2L["13"]["BorderSizePixel"] = 2;
+G2L["13"]["TextSize"] = 30;
+G2L["13"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["13"]["Size"] = UDim2.new(0, 174, 0, 27);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["13"]["Text"] = [[g00by Skybox]];
+G2L["13"]["Position"] = UDim2.new(0.51544, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+G2L["14"] = Instance.new("LocalScript", G2L["13"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton
+G2L["15"] = Instance.new("TextButton", G2L["f"]);
+G2L["15"]["BorderSizePixel"] = 2;
+G2L["15"]["TextSize"] = 30;
+G2L["15"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["15"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["15"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["15"]["Size"] = UDim2.new(0, 174, 0, 27);
+G2L["15"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["15"]["Text"] = [[g00by Particles]];
+G2L["15"]["Position"] = UDim2.new(0.038, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+G2L["16"] = Instance.new("LocalScript", G2L["15"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton
+G2L["17"] = Instance.new("TextButton", G2L["f"]);
+G2L["17"]["BorderSizePixel"] = 2;
+G2L["17"]["TextSize"] = 30;
+G2L["17"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["17"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["17"]["Size"] = UDim2.new(0, 152, 0, 27);
+G2L["17"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["17"]["Text"] = [[loud music]];
+G2L["17"]["Position"] = UDim2.new(0.46793, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+G2L["18"] = Instance.new("LocalScript", G2L["17"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.TextLabel
+G2L["19"] = Instance.new("TextLabel", G2L["17"]);
+G2L["19"]["BorderSizePixel"] = 0;
+G2L["19"]["TextSize"] = 20;
+G2L["19"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["19"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["19"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["19"]["BackgroundTransparency"] = 1;
+G2L["19"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["19"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["19"]["Text"] = [[i wasnt able to find his theme]];
+G2L["19"]["Position"] = UDim2.new(0.04605, 0, 0.48148, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.ImageLabel
+G2L["1a"] = Instance.new("ImageLabel", G2L["2"]);
+G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(51, 51, 51);
+G2L["1a"]["ImageTransparency"] = 0.33;
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["1a"]["Image"] = [[rbxassetid://86985289553621]];
+G2L["1a"]["Size"] = UDim2.new(0, 605, 0, 360);
+G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["BackgroundTransparency"] = 0.45;
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame
+G2L["1b"] = Instance.new("ScrollingFrame", G2L["2"]);
+G2L["1b"]["Active"] = true;
+G2L["1b"]["BorderSizePixel"] = 2;
+G2L["1b"]["CanvasSize"] = UDim2.new(0, 0, 3, 0);
+G2L["1b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1b"]["Size"] = UDim2.new(0, 107, 0, 338);
+G2L["1b"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1b"]["Position"] = UDim2.new(0.80331, 0, 0.02778, 0);
+G2L["1b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1b"]["BackgroundTransparency"] = 0.8;
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton
+G2L["1c"] = Instance.new("TextButton", G2L["1b"]);
+G2L["1c"]["TextStrokeTransparency"] = 0;
+G2L["1c"]["BorderSizePixel"] = 2;
+G2L["1c"]["TextStrokeColor3"] = Color3.fromRGB(31, 42, 255);
+G2L["1c"]["TextSize"] = 27;
+G2L["1c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1c"]["Size"] = UDim2.new(0, 86, 0, 38);
+G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 255);
+G2L["1c"]["Text"] = [[Erik]];
+G2L["1c"]["Position"] = UDim2.new(0.08411, 0, 0.01142, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+G2L["1d"] = Instance.new("LocalScript", G2L["1c"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton
+G2L["1e"] = Instance.new("TextButton", G2L["1b"]);
+G2L["1e"]["TextStrokeTransparency"] = 0;
+G2L["1e"]["BorderSizePixel"] = 2;
+G2L["1e"]["TextStrokeColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["1e"]["TextSize"] = 18;
+G2L["1e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1e"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["1e"]["Size"] = UDim2.new(0, 86, 0, 38);
+G2L["1e"]["BorderColor3"] = Color3.fromRGB(255, 202, 9);
+G2L["1e"]["Text"] = [[g00byd0lan]];
+G2L["1e"]["Position"] = UDim2.new(0.09346, 0, 0.05606, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+G2L["1f"] = Instance.new("LocalScript", G2L["1e"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton
+G2L["20"] = Instance.new("TextButton", G2L["1b"]);
+G2L["20"]["TextStrokeTransparency"] = 0;
+G2L["20"]["BorderSizePixel"] = 2;
+G2L["20"]["TextStrokeColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["20"]["TextSize"] = 18;
+G2L["20"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["20"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["20"]["Size"] = UDim2.new(0, 86, 0, 38);
+G2L["20"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["20"]["Text"] = [[V1RNU]];
+G2L["20"]["Position"] = UDim2.new(0.09346, 0, 0.10006, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+G2L["21"] = Instance.new("LocalScript", G2L["20"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton
+G2L["22"] = Instance.new("TextButton", G2L["1b"]);
+G2L["22"]["TextStrokeTransparency"] = 0;
+G2L["22"]["BorderSizePixel"] = 2;
+G2L["22"]["TextStrokeColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["22"]["TextSize"] = 18;
+G2L["22"]["TextColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["22"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["22"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["22"]["Size"] = UDim2.new(0, 86, 0, 38);
+G2L["22"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["22"]["Text"] = [[KID]];
+G2L["22"]["Position"] = UDim2.new(0.09346, 0, 0.14813, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+G2L["23"] = Instance.new("LocalScript", G2L["22"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton
+G2L["24"] = Instance.new("TextButton", G2L["1b"]);
+G2L["24"]["TextStrokeTransparency"] = 0;
+G2L["24"]["BorderSizePixel"] = 2;
+G2L["24"]["TextStrokeColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["24"]["TextSize"] = 18;
+G2L["24"]["TextColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["24"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["24"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["24"]["Size"] = UDim2.new(0, 86, 0, 38);
+G2L["24"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["24"]["Text"] = [[CREDITS]];
+G2L["24"]["Position"] = UDim2.new(0.093, 0, 0.197, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+G2L["25"] = Instance.new("LocalScript", G2L["24"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextLabel
+G2L["26"] = Instance.new("TextLabel", G2L["2"]);
+G2L["26"]["BorderSizePixel"] = 0;
+G2L["26"]["TextSize"] = 37;
+G2L["26"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["26"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["26"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["26"]["BackgroundTransparency"] = 1;
+G2L["26"]["Size"] = UDim2.new(0, 200, 0, 30);
+G2L["26"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["26"]["Text"] = [[V.I.T.R GUI REMAKE]];
+G2L["26"]["Position"] = UDim2.new(0.30413, 0, 0, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextLabel.LocalScript
+G2L["27"] = Instance.new("LocalScript", G2L["26"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["28"] = Instance.new("TextButton", G2L["2"]);
+G2L["28"]["BorderSizePixel"] = 0;
+G2L["28"]["TextSize"] = 25;
+G2L["28"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["28"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["28"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["28"]["BackgroundTransparency"] = 0.15;
+G2L["28"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["28"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["28"]["Text"] = [[RED A]];
+G2L["28"]["Position"] = UDim2.new(0.06116, 0, 0.175, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["29"] = Instance.new("LocalScript", G2L["28"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["2a"] = Instance.new("TextButton", G2L["2"]);
+G2L["2a"]["BorderSizePixel"] = 0;
+G2L["2a"]["TextSize"] = 25;
+G2L["2a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2a"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["2a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2a"]["BackgroundTransparency"] = 0.15;
+G2L["2a"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["2a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2a"]["Text"] = [[DISCO]];
+G2L["2a"]["Position"] = UDim2.new(0.22975, 0, 0.175, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["2b"] = Instance.new("LocalScript", G2L["2a"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["2c"] = Instance.new("TextButton", G2L["2"]);
+G2L["2c"]["BorderSizePixel"] = 0;
+G2L["2c"]["TextSize"] = 25;
+G2L["2c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["2c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2c"]["BackgroundTransparency"] = 0.15;
+G2L["2c"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["2c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2c"]["Text"] = [[CHAT]];
+G2L["2c"]["Position"] = UDim2.new(0.39504, 0, 0.175, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["2d"] = Instance.new("LocalScript", G2L["2c"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["2e"] = Instance.new("TextButton", G2L["2"]);
+G2L["2e"]["BorderSizePixel"] = 0;
+G2L["2e"]["TextSize"] = 25;
+G2L["2e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2e"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["2e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2e"]["BackgroundTransparency"] = 0.15;
+G2L["2e"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["2e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2e"]["Text"] = [[BBG]];
+G2L["2e"]["Position"] = UDim2.new(0.56364, 0, 0.175, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["2f"] = Instance.new("LocalScript", G2L["2e"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["30"] = Instance.new("TextButton", G2L["2"]);
+G2L["30"]["BorderSizePixel"] = 0;
+G2L["30"]["TextSize"] = 25;
+G2L["30"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["30"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["30"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["30"]["BackgroundTransparency"] = 0.15;
+G2L["30"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["30"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["30"]["Text"] = [[HEADS]];
+G2L["30"]["Position"] = UDim2.new(0.06116, 0, 0.28889, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["31"] = Instance.new("LocalScript", G2L["30"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["32"] = Instance.new("TextButton", G2L["2"]);
+G2L["32"]["BorderSizePixel"] = 0;
+G2L["32"]["TextSize"] = 25;
+G2L["32"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["32"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["32"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["32"]["BackgroundTransparency"] = 0.15;
+G2L["32"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["32"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["32"]["Text"] = [[JUMPS]];
+G2L["32"]["Position"] = UDim2.new(0.22975, 0, 0.28889, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["33"] = Instance.new("LocalScript", G2L["32"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["34"] = Instance.new("TextButton", G2L["2"]);
+G2L["34"]["BorderSizePixel"] = 0;
+G2L["34"]["TextSize"] = 26;
+G2L["34"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["34"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["34"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["34"]["BackgroundTransparency"] = 0.15;
+G2L["34"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["34"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["34"]["Text"] = [[TP ALL]];
+G2L["34"]["Position"] = UDim2.new(0.39504, 0, 0.28889, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["35"] = Instance.new("LocalScript", G2L["34"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["36"] = Instance.new("TextButton", G2L["2"]);
+G2L["36"]["BorderSizePixel"] = 0;
+G2L["36"]["TextSize"] = 25;
+G2L["36"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["36"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["36"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["36"]["BackgroundTransparency"] = 0.15;
+G2L["36"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["36"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["36"]["Text"] = [[DARK]];
+G2L["36"]["Position"] = UDim2.new(0.56364, 0, 0.28889, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["37"] = Instance.new("LocalScript", G2L["36"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["38"] = Instance.new("TextButton", G2L["2"]);
+G2L["38"]["BorderSizePixel"] = 0;
+G2L["38"]["TextSize"] = 25;
+G2L["38"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["38"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["38"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["38"]["BackgroundTransparency"] = 0.15;
+G2L["38"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["38"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["38"]["Text"] = [[MUSIC]];
+G2L["38"]["Position"] = UDim2.new(0.06116, 0, 0.39167, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["39"] = Instance.new("LocalScript", G2L["38"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["3a"] = Instance.new("TextButton", G2L["2"]);
+G2L["3a"]["BorderSizePixel"] = 0;
+G2L["3a"]["TextSize"] = 25;
+G2L["3a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3a"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["3a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3a"]["BackgroundTransparency"] = 0.15;
+G2L["3a"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["3a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3a"]["Text"] = [[MSG]];
+G2L["3a"]["Position"] = UDim2.new(0.22975, 0, 0.39167, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["3b"] = Instance.new("LocalScript", G2L["3a"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["3c"] = Instance.new("TextButton", G2L["2"]);
+G2L["3c"]["BorderSizePixel"] = 0;
+G2L["3c"]["TextSize"] = 25;
+G2L["3c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3c"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["3c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3c"]["BackgroundTransparency"] = 0.15;
+G2L["3c"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["3c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3c"]["Text"] = [[HINT]];
+G2L["3c"]["Position"] = UDim2.new(0.39504, 0, 0.39167, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["3d"] = Instance.new("LocalScript", G2L["3c"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["3e"] = Instance.new("TextButton", G2L["2"]);
+G2L["3e"]["BorderSizePixel"] = 0;
+G2L["3e"]["TextSize"] = 25;
+G2L["3e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3e"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["3e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3e"]["BackgroundTransparency"] = 0.15;
+G2L["3e"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["3e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3e"]["Text"] = [[SPEED]];
+G2L["3e"]["Position"] = UDim2.new(0.56364, 0, 0.39167, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["3f"] = Instance.new("LocalScript", G2L["3e"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["40"] = Instance.new("TextButton", G2L["2"]);
+G2L["40"]["BorderSizePixel"] = 0;
+G2L["40"]["TextSize"] = 25;
+G2L["40"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["40"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["40"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["40"]["BackgroundTransparency"] = 0.15;
+G2L["40"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["40"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["40"]["Text"] = [[TROLL]];
+G2L["40"]["Position"] = UDim2.new(0.06116, 0, 0.50556, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["41"] = Instance.new("LocalScript", G2L["40"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["42"] = Instance.new("TextButton", G2L["2"]);
+G2L["42"]["BorderSizePixel"] = 0;
+G2L["42"]["TextSize"] = 25;
+G2L["42"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["42"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["42"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["42"]["BackgroundTransparency"] = 0.15;
+G2L["42"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["42"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["42"]["Text"] = [[CAM]];
+G2L["42"]["Position"] = UDim2.new(0.22975, 0, 0.50556, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["43"] = Instance.new("LocalScript", G2L["42"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["44"] = Instance.new("TextButton", G2L["2"]);
+G2L["44"]["BorderSizePixel"] = 0;
+G2L["44"]["TextSize"] = 25;
+G2L["44"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["44"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["44"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["44"]["BackgroundTransparency"] = 0.15;
+G2L["44"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["44"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["44"]["Text"] = [[PARTS]];
+G2L["44"]["Position"] = UDim2.new(0.39504, 0, 0.50556, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["45"] = Instance.new("LocalScript", G2L["44"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["46"] = Instance.new("TextButton", G2L["2"]);
+G2L["46"]["BorderSizePixel"] = 0;
+G2L["46"]["TextSize"] = 19;
+G2L["46"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["46"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["46"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["46"]["BackgroundTransparency"] = 0.15;
+G2L["46"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["46"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["46"]["Text"] = [[PLATFORM]];
+G2L["46"]["Position"] = UDim2.new(0.56364, 0, 0.50556, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["47"] = Instance.new("LocalScript", G2L["46"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3
+G2L["48"] = Instance.new("Frame", G2L["2"]);
+G2L["48"]["Visible"] = false;
+G2L["48"]["BorderSizePixel"] = 2;
+G2L["48"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["48"]["Size"] = UDim2.new(0, 421, 0, 298);
+G2L["48"]["Position"] = UDim2.new(-0.69587, 0, 0.06944, 0);
+G2L["48"]["BorderColor3"] = Color3.fromRGB(245, 253, 255);
+G2L["48"]["Name"] = [[TargetFrame3]];
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextLabel
+G2L["49"] = Instance.new("TextLabel", G2L["48"]);
+G2L["49"]["BorderSizePixel"] = 2;
+G2L["49"]["TextSize"] = 30;
+G2L["49"]["TextStrokeColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["49"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["49"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["49"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["49"]["Size"] = UDim2.new(0, 408, 0, 29);
+G2L["49"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["49"]["Text"] = [[V1RNU]];
+G2L["49"]["Position"] = UDim2.new(0.01425, 0, 0.0302, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton
+G2L["4a"] = Instance.new("TextButton", G2L["48"]);
+G2L["4a"]["BorderSizePixel"] = 2;
+G2L["4a"]["TextSize"] = 29;
+G2L["4a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4a"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4a"]["Size"] = UDim2.new(0, 207, 0, 27);
+G2L["4a"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["4a"]["Text"] = [[V1RNU decal spam]];
+G2L["4a"]["Position"] = UDim2.new(0.038, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+G2L["4b"] = Instance.new("LocalScript", G2L["4a"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton
+G2L["4c"] = Instance.new("TextButton", G2L["48"]);
+G2L["4c"]["BorderSizePixel"] = 2;
+G2L["4c"]["TextSize"] = 30;
+G2L["4c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4c"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4c"]["Size"] = UDim2.new(0, 180, 0, 27);
+G2L["4c"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["4c"]["Text"] = [[V1RNU Skybox]];
+G2L["4c"]["Position"] = UDim2.new(0.55344, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+G2L["4d"] = Instance.new("LocalScript", G2L["4c"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton
+G2L["4e"] = Instance.new("TextButton", G2L["48"]);
+G2L["4e"]["BorderSizePixel"] = 2;
+G2L["4e"]["TextSize"] = 30;
+G2L["4e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4e"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["4e"]["Size"] = UDim2.new(0, 187, 0, 27);
+G2L["4e"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["4e"]["Text"] = [[V1RNU Particles]];
+G2L["4e"]["Position"] = UDim2.new(0.038, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+G2L["4f"] = Instance.new("LocalScript", G2L["4e"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton
+G2L["50"] = Instance.new("TextButton", G2L["48"]);
+G2L["50"]["BorderSizePixel"] = 2;
+G2L["50"]["TextSize"] = 30;
+G2L["50"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["50"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["50"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["50"]["Size"] = UDim2.new(0, 162, 0, 27);
+G2L["50"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["50"]["Text"] = [[V1RNU theme]];
+G2L["50"]["Position"] = UDim2.new(0.50119, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+G2L["51"] = Instance.new("LocalScript", G2L["50"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextLabel
+G2L["52"] = Instance.new("TextLabel", G2L["2"]);
+G2L["52"]["BorderSizePixel"] = 0;
+G2L["52"]["TextSize"] = 16;
+G2L["52"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["52"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["52"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["52"]["BackgroundTransparency"] = 1;
+G2L["52"]["Size"] = UDim2.new(0, 200, 0, 14);
+G2L["52"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["52"]["Text"] = [[V immortal team revival gui, rblx terminated my previous one]];
+G2L["52"]["Position"] = UDim2.new(0.29752, 0, 0.08333, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4
+G2L["53"] = Instance.new("Frame", G2L["2"]);
+G2L["53"]["Visible"] = false;
+G2L["53"]["BorderSizePixel"] = 2;
+G2L["53"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["53"]["Size"] = UDim2.new(0, 421, 0, 298);
+G2L["53"]["Position"] = UDim2.new(-0.69587, 0, 0.06944, 0);
+G2L["53"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["53"]["Name"] = [[TargetFrame4]];
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextLabel
+G2L["54"] = Instance.new("TextLabel", G2L["53"]);
+G2L["54"]["BorderSizePixel"] = 2;
+G2L["54"]["TextSize"] = 30;
+G2L["54"]["TextStrokeColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["54"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["54"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["54"]["TextColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["54"]["Size"] = UDim2.new(0, 408, 0, 29);
+G2L["54"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["54"]["Text"] = [[LIL ANNOYIN KID]];
+G2L["54"]["Position"] = UDim2.new(0.01425, 0, 0.0302, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton
+G2L["55"] = Instance.new("TextButton", G2L["53"]);
+G2L["55"]["TextWrapped"] = true;
+G2L["55"]["BorderSizePixel"] = 2;
+G2L["55"]["TextSize"] = 29;
+G2L["55"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["55"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["55"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["55"]["Size"] = UDim2.new(0, 180, 0, 27);
+G2L["55"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["55"]["Text"] = [[KID decal spam]];
+G2L["55"]["Position"] = UDim2.new(0.038, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+G2L["56"] = Instance.new("LocalScript", G2L["55"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton
+G2L["57"] = Instance.new("TextButton", G2L["53"]);
+G2L["57"]["BorderSizePixel"] = 2;
+G2L["57"]["TextSize"] = 30;
+G2L["57"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["57"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["57"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["57"]["Size"] = UDim2.new(0, 133, 0, 27);
+G2L["57"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["57"]["Text"] = [[KID Skybox]];
+G2L["57"]["Position"] = UDim2.new(0.50119, 0, 0.1745, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+G2L["58"] = Instance.new("LocalScript", G2L["57"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton
+G2L["59"] = Instance.new("TextButton", G2L["53"]);
+G2L["59"]["BorderSizePixel"] = 2;
+G2L["59"]["TextSize"] = 30;
+G2L["59"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["59"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["59"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["59"]["Size"] = UDim2.new(0, 156, 0, 27);
+G2L["59"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["59"]["Text"] = [[KID Particles]];
+G2L["59"]["Position"] = UDim2.new(0.038, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+G2L["5a"] = Instance.new("LocalScript", G2L["59"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton
+G2L["5b"] = Instance.new("TextButton", G2L["53"]);
+G2L["5b"]["BorderSizePixel"] = 2;
+G2L["5b"]["TextSize"] = 30;
+G2L["5b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5b"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5b"]["Size"] = UDim2.new(0, 124, 0, 27);
+G2L["5b"]["BorderColor3"] = Color3.fromRGB(174, 89, 189);
+G2L["5b"]["Text"] = [[KID theme]];
+G2L["5b"]["Position"] = UDim2.new(0.43468, 0, 0.30201, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+G2L["5c"] = Instance.new("LocalScript", G2L["5b"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5
+G2L["5d"] = Instance.new("Frame", G2L["2"]);
+G2L["5d"]["Visible"] = false;
+G2L["5d"]["BorderSizePixel"] = 2;
+G2L["5d"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5d"]["Size"] = UDim2.new(0, 421, 0, 298);
+G2L["5d"]["Position"] = UDim2.new(-0.69587, 0, 0.06944, 0);
+G2L["5d"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["5d"]["Name"] = [[TargetFrame5]];
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["5e"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["5e"]["BorderSizePixel"] = 2;
+G2L["5e"]["TextSize"] = 30;
+G2L["5e"]["TextStrokeColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["5e"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5e"]["TextColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["5e"]["Size"] = UDim2.new(0, 420, 0, 38);
+G2L["5e"]["BorderColor3"] = Color3.fromRGB(189, 189, 189);
+G2L["5e"]["Text"] = [[CREDITS TO]];
+G2L["5e"]["Position"] = UDim2.new(0, 0, 0, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["5f"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["5f"]["BorderSizePixel"] = 0;
+G2L["5f"]["TextSize"] = 31;
+G2L["5f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["5f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["5f"]["BackgroundTransparency"] = 1;
+G2L["5f"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["5f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5f"]["Text"] = [[MAINLY]];
+G2L["5f"]["Position"] = UDim2.new(0.019, 0, 0.15101, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["60"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["60"]["BorderSizePixel"] = 0;
+G2L["60"]["TextSize"] = 14;
+G2L["60"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["60"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["60"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["60"]["BackgroundTransparency"] = 1;
+G2L["60"]["Size"] = UDim2.new(0, 141, 0, 36);
+G2L["60"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["60"]["Text"] = [[22, 0rbkidd, x9, nao  (me)]];
+G2L["60"]["Position"] = UDim2.new(0.05463, 0, 0.31879, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["61"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["61"]["BorderSizePixel"] = 0;
+G2L["61"]["TextSize"] = 14;
+G2L["61"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["61"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["61"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["61"]["BackgroundTransparency"] = 1;
+G2L["61"]["Size"] = UDim2.new(0, 176, 0, 36);
+G2L["61"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["61"]["Text"] = [[V IMMORTAL TEAM, HAX, CG, 99]];
+G2L["61"]["Position"] = UDim2.new(0.52257, 0, 0.31208, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["62"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["62"]["BorderSizePixel"] = 0;
+G2L["62"]["TextSize"] = 31;
+G2L["62"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["62"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["62"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["62"]["BackgroundTransparency"] = 1;
+G2L["62"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["62"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["62"]["Text"] = [[LESS IMPORTANT]];
+G2L["62"]["Position"] = UDim2.new(0.52257, 0, 0.15101, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["63"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["63"]["BorderSizePixel"] = 0;
+G2L["63"]["TextSize"] = 27;
+G2L["63"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["63"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["63"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["63"]["BackgroundTransparency"] = 1;
+G2L["63"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["63"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["63"]["Text"] = [[CURRENT DISCORD]];
+G2L["63"]["Position"] = UDim2.new(0.019, 0, 0.46309, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["64"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["64"]["BorderSizePixel"] = 0;
+G2L["64"]["TextSize"] = 14;
+G2L["64"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["64"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["64"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["64"]["BackgroundTransparency"] = 1;
+G2L["64"]["Size"] = UDim2.new(0, 141, 0, 36);
+G2L["64"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["64"]["Text"] = [[.gg/MKDrrJfm]];
+G2L["64"]["Position"] = UDim2.new(0.05463, 0, 0.63087, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["65"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["65"]["BorderSizePixel"] = 0;
+G2L["65"]["TextSize"] = 27;
+G2L["65"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["65"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["65"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["65"]["BackgroundTransparency"] = 1;
+G2L["65"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["65"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["65"]["Text"] = [[V.I.T.R TEAM OWNERS]];
+G2L["65"]["Position"] = UDim2.new(0.49406, 0, 0.46309, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TargetFrame5.TextLabel
+G2L["66"] = Instance.new("TextLabel", G2L["5d"]);
+G2L["66"]["BorderSizePixel"] = 0;
+G2L["66"]["TextSize"] = 14;
+G2L["66"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["66"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["66"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["66"]["BackgroundTransparency"] = 1;
+G2L["66"]["Size"] = UDim2.new(0, 141, 0, 36);
+G2L["66"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["66"]["Text"] = [[V1RNU, 0rbkidd]];
+G2L["66"]["Position"] = UDim2.new(0.59145, 0, 0.64094, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["67"] = Instance.new("TextButton", G2L["2"]);
+G2L["67"]["BorderSizePixel"] = 0;
+G2L["67"]["TextSize"] = 25;
+G2L["67"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["67"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["67"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["67"]["BackgroundTransparency"] = 0.15;
+G2L["67"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["67"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["67"]["Text"] = [[PHONK]];
+G2L["67"]["Position"] = UDim2.new(0.06116, 0, 0.61667, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["68"] = Instance.new("LocalScript", G2L["67"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextLabel
+G2L["69"] = Instance.new("TextLabel", G2L["2"]);
+G2L["69"]["BorderSizePixel"] = 0;
+G2L["69"]["TextSize"] = 14;
+G2L["69"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["69"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Italic);
+G2L["69"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["69"]["BackgroundTransparency"] = 1;
+G2L["69"]["Size"] = UDim2.new(0, 120, 0, 25);
+G2L["69"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["69"]["Text"] = [[Current version 0.3]];
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["6a"] = Instance.new("TextButton", G2L["2"]);
+G2L["6a"]["BorderSizePixel"] = 0;
+G2L["6a"]["TextSize"] = 25;
+G2L["6a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6a"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["6a"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6a"]["BackgroundTransparency"] = 0.15;
+G2L["6a"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["6a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6a"]["Text"] = [[INV MAP]];
+G2L["6a"]["Position"] = UDim2.new(0.22975, 0, 0.61667, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["6b"] = Instance.new("LocalScript", G2L["6a"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["6c"] = Instance.new("TextButton", G2L["2"]);
+G2L["6c"]["BorderSizePixel"] = 0;
+G2L["6c"]["TextSize"] = 25;
+G2L["6c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6c"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["6c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6c"]["BackgroundTransparency"] = 0.15;
+G2L["6c"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["6c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6c"]["Text"] = [[PARTS2]];
+G2L["6c"]["Position"] = UDim2.new(0.39835, 0, 0.61667, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["6d"] = Instance.new("LocalScript", G2L["6c"]);
+
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["6e"] = Instance.new("TextButton", G2L["2"]);
+G2L["6e"]["BorderSizePixel"] = 0;
+G2L["6e"]["TextSize"] = 25;
+G2L["6e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6e"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["6e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6e"]["BackgroundTransparency"] = 0.15;
+G2L["6e"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["6e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6e"]["Text"] = [[CHAT]];
+G2L["6e"]["Position"] = UDim2.new(0.22975, 0, 0.72222, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["6f"] = Instance.new("TextButton", G2L["2"]);
+G2L["6f"]["BorderSizePixel"] = 0;
+G2L["6f"]["TextSize"] = 25;
+G2L["6f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6f"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["6f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6f"]["BackgroundTransparency"] = 0.15;
+G2L["6f"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["6f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6f"]["Text"] = [[CHAT]];
+G2L["6f"]["Position"] = UDim2.new(0.06116, 0, 0.72222, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["70"] = Instance.new("TextButton", G2L["2"]);
+G2L["70"]["BorderSizePixel"] = 0;
+G2L["70"]["TextSize"] = 25;
+G2L["70"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["70"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["70"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["70"]["BackgroundTransparency"] = 0.15;
+G2L["70"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["70"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["70"]["Text"] = [[CHAT]];
+G2L["70"]["Position"] = UDim2.new(0.06116, 0, 0.82778, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["71"] = Instance.new("TextButton", G2L["2"]);
+G2L["71"]["BorderSizePixel"] = 0;
+G2L["71"]["TextSize"] = 25;
+G2L["71"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["71"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["71"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["71"]["BackgroundTransparency"] = 0.15;
+G2L["71"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["71"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["71"]["Text"] = [[CHAT]];
+G2L["71"]["Position"] = UDim2.new(0.22975, 0, 0.82778, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["72"] = Instance.new("TextButton", G2L["2"]);
+G2L["72"]["BorderSizePixel"] = 0;
+G2L["72"]["TextSize"] = 25;
+G2L["72"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["72"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["72"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["72"]["BackgroundTransparency"] = 0.15;
+G2L["72"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["72"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["72"]["Text"] = [[CHAT]];
+G2L["72"]["Position"] = UDim2.new(0.4, 0, 0.82778, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["73"] = Instance.new("TextButton", G2L["2"]);
+G2L["73"]["BorderSizePixel"] = 0;
+G2L["73"]["TextSize"] = 25;
+G2L["73"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["73"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["73"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["73"]["BackgroundTransparency"] = 0.15;
+G2L["73"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["73"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["73"]["Text"] = [[CHAT]];
+G2L["73"]["Position"] = UDim2.new(0.56364, 0, 0.82778, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["74"] = Instance.new("TextButton", G2L["2"]);
+G2L["74"]["BorderSizePixel"] = 0;
+G2L["74"]["TextSize"] = 25;
+G2L["74"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["74"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["74"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["74"]["BackgroundTransparency"] = 0.15;
+G2L["74"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["74"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["74"]["Text"] = [[CHAT]];
+G2L["74"]["Position"] = UDim2.new(0.56364, 0, 0.72222, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["75"] = Instance.new("TextButton", G2L["2"]);
+G2L["75"]["BorderSizePixel"] = 0;
+G2L["75"]["TextSize"] = 25;
+G2L["75"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["75"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["75"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["75"]["BackgroundTransparency"] = 0.15;
+G2L["75"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["75"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["75"]["Text"] = [[CHAT]];
+G2L["75"]["Position"] = UDim2.new(0.4, 0, 0.72222, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton
+G2L["76"] = Instance.new("TextButton", G2L["2"]);
+G2L["76"]["BorderSizePixel"] = 0;
+G2L["76"]["TextSize"] = 25;
+G2L["76"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["76"]["BackgroundColor3"] = Color3.fromRGB(208, 208, 208);
+G2L["76"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["76"]["BackgroundTransparency"] = 0.15;
+G2L["76"]["Size"] = UDim2.new(0, 83, 0, 25);
+G2L["76"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["76"]["Text"] = [[CHAT]];
+G2L["76"]["Position"] = UDim2.new(0.56364, 0, 0.61667, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+G2L["77"] = Instance.new("LocalScript", G2L["76"]);
+
+
+
+-- StarterGui.LoginGui.LoginFrame
+G2L["78"] = Instance.new("Frame", G2L["1"]);
+G2L["78"]["BorderSizePixel"] = 0;
+G2L["78"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["78"]["Size"] = UDim2.new(0, 358, 0, 448);
+G2L["78"]["Position"] = UDim2.new(0.34675, 0, -0.13744, 0);
+G2L["78"]["BorderColor3"] = Color3.fromRGB(114, 141, 117);
+G2L["78"]["Name"] = [[LoginFrame]];
+
+
+-- StarterGui.LoginGui.LoginFrame.LocalScript
+G2L["79"] = Instance.new("LocalScript", G2L["78"]);
+
+
+
+-- StarterGui.LoginGui.LoginFrame.LocalScript
+G2L["7a"] = Instance.new("LocalScript", G2L["78"]);
+
+
+
+-- StarterGui.LoginGui.LoginFrame.PasswordBox
+G2L["7b"] = Instance.new("TextBox", G2L["78"]);
+G2L["7b"]["Name"] = [[PasswordBox]];
+G2L["7b"]["BorderSizePixel"] = 0;
+G2L["7b"]["TextWrapped"] = true;
+G2L["7b"]["TextTruncate"] = Enum.TextTruncate.SplitWord;
+G2L["7b"]["TextSize"] = 27;
+G2L["7b"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7b"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7b"]["PlaceholderText"] = [[Password]];
+G2L["7b"]["Size"] = UDim2.new(0, 226, 0, 32);
+G2L["7b"]["Position"] = UDim2.new(0.18182, 0, 0.36607, 0);
+G2L["7b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7b"]["Text"] = [[]];
+G2L["7b"]["BackgroundTransparency"] = 0.15;
+
+
+-- StarterGui.LoginGui.LoginFrame.UsernameBox
+G2L["7c"] = Instance.new("TextBox", G2L["78"]);
+G2L["7c"]["Name"] = [[UsernameBox]];
+G2L["7c"]["BorderSizePixel"] = 0;
+G2L["7c"]["TextWrapped"] = true;
+G2L["7c"]["TextSize"] = 27;
+G2L["7c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7c"]["PlaceholderText"] = [[Login]];
+G2L["7c"]["Size"] = UDim2.new(0, 226, 0, 32);
+G2L["7c"]["Position"] = UDim2.new(0.18182, 0, 0.22768, 0);
+G2L["7c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7c"]["Text"] = [[]];
+G2L["7c"]["BackgroundTransparency"] = 0.15;
+
+
+-- StarterGui.LoginGui.LoginFrame.LoginButton
+G2L["7d"] = Instance.new("TextButton", G2L["78"]);
+G2L["7d"]["BorderSizePixel"] = 0;
+G2L["7d"]["TextSize"] = 32;
+G2L["7d"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7d"]["BackgroundColor3"] = Color3.fromRGB(255, 248, 252);
+G2L["7d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Michroma.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["7d"]["Size"] = UDim2.new(0, 91, 0, 35);
+G2L["7d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7d"]["Text"] = [[Login]];
+G2L["7d"]["Name"] = [[LoginButton]];
+G2L["7d"]["Position"] = UDim2.new(0.36872, 0, 0.61384, 0);
+
+
+-- StarterGui.LoginGui.LoginFrame.LoginButton.UIGradient
+G2L["7e"] = Instance.new("UIGradient", G2L["7d"]);
+G2L["7e"]["Color"] = ColorSequence.new{ColorSequenceKeypoint.new(0.000, Color3.fromRGB(18, 22, 255)),ColorSequenceKeypoint.new(0.540, Color3.fromRGB(181, 76, 255)),ColorSequenceKeypoint.new(0.943, Color3.fromRGB(255, 0, 5)),ColorSequenceKeypoint.new(1.000, Color3.fromRGB(255, 0, 5))};
+
+
+-- StarterGui.LoginGui.LoginFrame.StatusLabel
+G2L["7f"] = Instance.new("TextLabel", G2L["78"]);
+G2L["7f"]["TextStrokeTransparency"] = 0;
+G2L["7f"]["BorderSizePixel"] = 0;
+G2L["7f"]["TextSize"] = 35;
+G2L["7f"]["TextTransparency"] = 0.53;
+G2L["7f"]["TextStrokeColor3"] = Color3.fromRGB(69, 101, 48);
+G2L["7f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7f"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7f"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7f"]["BackgroundTransparency"] = 1;
+G2L["7f"]["Size"] = UDim2.new(0, 200, 0, 50);
+G2L["7f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7f"]["Text"] = [[]];
+G2L["7f"]["Name"] = [[StatusLabel]];
+G2L["7f"]["Position"] = UDim2.new(0.22067, 0, 0.46875, 0);
+
+
+-- StarterGui.LoginGui.LoginFrame.TextLabel
+G2L["80"] = Instance.new("TextLabel", G2L["78"]);
+G2L["80"]["BorderSizePixel"] = 0;
+G2L["80"]["TextSize"] = 19;
+G2L["80"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["80"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["80"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["80"]["BackgroundTransparency"] = 1;
+G2L["80"]["Size"] = UDim2.new(0, 123, 0, 25);
+G2L["80"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["80"]["Text"] = [[APPROVED BY NAO]];
+G2L["80"]["Position"] = UDim2.new(0.02514, 0, 0.06027, 0);
+
+
+-- StarterGui.LoginGui.LoginFrame.ImageLabel
+G2L["81"] = Instance.new("ImageLabel", G2L["78"]);
+G2L["81"]["BorderSizePixel"] = 0;
+G2L["81"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["81"]["Image"] = [[rbxassetid://117932556640836]];
+G2L["81"]["Size"] = UDim2.new(0, 70, 0, 50);
+G2L["81"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["81"]["BackgroundTransparency"] = 1;
+G2L["81"]["Position"] = UDim2.new(0.39385, 0, 0.03348, 0);
+
+
+-- StarterGui.LoginGui.LoginFrame.ImageLabel
+G2L["82"] = Instance.new("ImageLabel", G2L["78"]);
+G2L["82"]["BorderSizePixel"] = 0;
+G2L["82"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+-- [ERROR] cannot convert ImageContent, please report to "https://github.com/uniquadev/GuiToLuaConverter/issues"
+G2L["82"]["Image"] = [[rbxassetid://122748909653995]];
+G2L["82"]["Size"] = UDim2.new(0, 222, 0, 90);
+G2L["82"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["82"]["Position"] = UDim2.new(0.18436, 0, 0.72545, 0);
+
+
+-- StarterGui.LoginGui.MainFrame.LocalScript
+local function C_3()
+local script = G2L["3"];
+	local frame = script.Parent
+	local dragging = false
+	local dragStart = nil
+	local startPos = nil
+	
+	frame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	frame.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement and dragging then
+			local delta = input.Position - dragStart
+			frame.Position = UDim2.new(
+				startPos.X.Scale,
+				startPos.X.Offset + delta.X,
+				startPos.Y.Scale,
+				startPos.Y.Offset + delta.Y
+			)
+		end
+	end)
+	
+end;
+task.spawn(C_3);
+-- StarterGui.LoginGui.MainFrame.LocalScript
+local function C_4()
+local script = G2L["4"];
+	local frame = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	
+	-- Function to show notification
+	local function showNotification(text)
+		game:GetService("StarterGui"):SetCore("SendNotification", {
+			Title = "enjoy",
+			Text = text,
+			Duration = 5, -- seconds
+			Callback = nil
+		})
+	end
+	
+	-- Detect when the Frame becomes visible
+	frame:GetPropertyChangedSignal("Visible"):Connect(function()
+		if frame.Visible then
+			showNotification("CONGRATS ON LOGGING IN!")
+		end
+	end)
+	
+end;
+task.spawn(C_4);
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+local function C_8()
+local script = G2L["8"];
+	-- LocalScript inside a TextButton
+	local button = script.Parent
+	local decalID = "rbxassetid://115422007619445" -- replace with your decal ID
+	
+	local function spamDecalsOnAllParts()
+		for _, obj in ipairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				-- Remove all existing decals and textures
+				for _, child in ipairs(obj:GetChildren()) do
+					if child:IsA("Decal") or child:IsA("Texture") then
+						child:Destroy()
+					end
+				end
+	
+				-- Apply your decal to all six faces
+				for _, face in pairs(Enum.NormalId:GetEnumItems()) do
+					local newDecal = Instance.new("Decal")
+					newDecal.Texture = decalID
+					newDecal.Face = face
+					newDecal.Parent = obj
+				end
+			end
+		end
+		print("All parts now have your decal! Chaos achieved ✅")
+	end
+	
+	-- Connect the function to the button click
+	button.MouseButton1Click:Connect(spamDecalsOnAllParts)
+	
+end;
+task.spawn(C_8);
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+local function C_a()
+local script = G2L["a"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local button = script.Parent
+	
+		local s = Instance.new("Sky")
+		s.Name = "Sky"
+		s.Parent = game.Lighting
+		s.SkyboxBk = "rbxassetid://115422007619445"
+		s.SkyboxDn = "rbxassetid://115422007619445"
+		s.SkyboxFt = "rbxassetid://115422007619445"
+		s.SkyboxLf = "rbxassetid://115422007619445"
+		s.SkyboxRt = "rbxassetid://115422007619445"
+		s.SkyboxUp = "rbxassetid://115422007619445"
+		game.Lighting.TimeOfDay = 12
+		
+	end)
+	
+end;
+task.spawn(C_a);
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+local function C_c()
+local script = G2L["c"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for i, v in pairs(game.Players:GetPlayers()) do
+			if v.Character and v.Character:FindFirstChild("Head") then
+				for j = 1, 4 do  
+					local azezigetsharko = Instance.new("ParticleEmitter")
+					azezigetsharko.Parent = v.Character.Head
+					azezigetsharko.Texture = "rbxassetid://115422007619445"
+					azezigetsharko.Rate = 50
+					azezigetsharko.VelocitySpread = 100000
+	
+				end
+			end
+		end
+		wait(2)
+	
+	end)
+	
+end;
+task.spawn(C_c);
+-- StarterGui.LoginGui.MainFrame.TargetFrame.TextButton.LocalScript
+local function C_e()
+local script = G2L["e"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local gui = player:WaitForChild("PlayerGui")
+	
+	-- Make a Sound object (if not already made)
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://139488665764275" -- 🔊 Replace with your music ID
+	sound.Volume = 1 -- adjust volume (0 to 10)
+	sound.Looped = true -- should it loop?
+	sound.Parent = gui
+	
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+	
+end;
+task.spawn(C_e);
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+local function C_12()
+local script = G2L["12"];
+	-- LocalScript inside a TextButton
+	local button = script.Parent
+	local decalID = "rbxassetid://108522596954757" -- replace with your decal ID
+	
+	local function spamDecalsOnAllParts()
+		for _, obj in ipairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				-- Remove all existing decals and textures
+				for _, child in ipairs(obj:GetChildren()) do
+					if child:IsA("Decal") or child:IsA("Texture") then
+						child:Destroy()
+					end
+				end
+	
+				-- Apply your decal to all six faces
+				for _, face in pairs(Enum.NormalId:GetEnumItems()) do
+					local newDecal = Instance.new("Decal")
+					newDecal.Texture = decalID
+					newDecal.Face = face
+					newDecal.Parent = obj
+				end
+			end
+		end
+		print("All parts now have your decal! Chaos achieved ✅")
+	end
+	
+	-- Connect the function to the button click
+	button.MouseButton1Click:Connect(spamDecalsOnAllParts)
+	
+end;
+task.spawn(C_12);
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+local function C_14()
+local script = G2L["14"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local button = script.Parent
+	
+		local s = Instance.new("Sky")
+		s.Name = "Sky"
+		s.Parent = game.Lighting
+		s.SkyboxBk = "rbxassetid://108522596954757"
+		s.SkyboxDn = "rbxassetid://108522596954757"
+		s.SkyboxFt = "rbxassetid://108522596954757"
+		s.SkyboxLf = "rbxassetid://108522596954757"
+		s.SkyboxRt = "rbxassetid://108522596954757"
+		s.SkyboxUp = "rbxassetid://108522596954757"
+		game.Lighting.TimeOfDay = 12
+		
+	end)
+	
+end;
+task.spawn(C_14);
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+local function C_16()
+local script = G2L["16"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for i, v in pairs(game.Players:GetPlayers()) do
+			if v.Character and v.Character:FindFirstChild("Head") then
+				for j = 1, 4 do  
+					local azezigetsharko = Instance.new("ParticleEmitter")
+					azezigetsharko.Parent = v.Character.Head
+					azezigetsharko.Texture = "rbxassetid://108522596954757"
+					azezigetsharko.Rate = 20
+					azezigetsharko.VelocitySpread = 100000
+	
+				end
+			end
+		end
+		wait(2)
+	
+	end)
+	
+end;
+task.spawn(C_16);
+-- StarterGui.LoginGui.MainFrame.TargetFrame2.TextButton.LocalScript
+local function C_18()
+local script = G2L["18"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local gui = player:WaitForChild("PlayerGui")
+	
+	-- Make a Sound object (if not already made)
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://99672094146086" -- 🔊 Replace with your music ID
+	sound.Volume = 1 -- adjust volume (0 to 10)
+	sound.Looped = true -- should it loop?
+	sound.Parent = gui
+	
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+	
+end;
+task.spawn(C_18);
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+local function C_1d()
+local script = G2L["1d"];
+	-- LocalScript inside the TextButton
+	
+	local TweenService = game:GetService("TweenService")
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	-- 🔹 Specify the target frame's name
+	local TARGET_FRAME_NAME = "TargetFrame" -- change to your frame name
+	
+	-- Wait for the frame anywhere inside PlayerGui
+	local function findFrame(name)
+		local gui = player:WaitForChild("PlayerGui")
+		return gui:FindFirstChild(name, true) -- recursive search
+	end
+	
+	local frame = findFrame(TARGET_FRAME_NAME)
+	if not frame then
+		warn("Frame '" .. TARGET_FRAME_NAME .. "' not found!")
+		return
+	end
+	
+	-- Save positions
+	local onscreenPos = frame.Position
+	local offscreenPos = UDim2.new(-1, 0, onscreenPos.Y.Scale, onscreenPos.Y.Offset)
+	
+	-- Start hidden offscreen
+	frame.Position = offscreenPos
+	frame.Visible = false
+	
+	-- Tween settings (smooth slide)
+	local tweenInfo = TweenInfo.new(
+		0.7,
+		Enum.EasingStyle.Sine,
+		Enum.EasingDirection.InOut
+	)
+	
+	-- Global tracker for only-one-open
+	if not _G.CurrentOpenFrame then
+		_G.CurrentOpenFrame = nil
+	end
+	
+	-- Slide in
+	local function slideIn(targetFrame)
+		targetFrame.Visible = true
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = onscreenPos})
+		tween:Play()
+	end
+	
+	-- Slide out
+	local function slideOut(targetFrame)
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = offscreenPos})
+		tween:Play()
+		tween.Completed:Connect(function()
+			targetFrame.Visible = false
+		end)
+	end
+	
+	-- Button click
+	button.MouseButton1Click:Connect(function()
+		if _G.CurrentOpenFrame == frame then
+			slideOut(frame)
+			_G.CurrentOpenFrame = nil
+		else
+			if _G.CurrentOpenFrame then
+				slideOut(_G.CurrentOpenFrame)
+			end
+			slideIn(frame)
+			_G.CurrentOpenFrame = frame
+		end
+	end)
+	
+end;
+task.spawn(C_1d);
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+local function C_1f()
+local script = G2L["1f"];
+	-- LocalScript inside the TextButton
+	
+	local TweenService = game:GetService("TweenService")
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	-- 🔹 Specify the target frame's name
+	local TARGET_FRAME_NAME = "TargetFrame2" -- change to your frame name
+	
+	-- Wait for the frame anywhere inside PlayerGui
+	local function findFrame(name)
+		local gui = player:WaitForChild("PlayerGui")
+		return gui:FindFirstChild(name, true) -- recursive search
+	end
+	
+	local frame = findFrame(TARGET_FRAME_NAME)
+	if not frame then
+		warn("Frame '" .. TARGET_FRAME_NAME .. "' not found!")
+		return
+	end
+	
+	-- Save positions
+	local onscreenPos = frame.Position
+	local offscreenPos = UDim2.new(-1, 0, onscreenPos.Y.Scale, onscreenPos.Y.Offset)
+	
+	-- Start hidden offscreen
+	frame.Position = offscreenPos
+	frame.Visible = false
+	
+	-- Tween settings (smooth slide)
+	local tweenInfo = TweenInfo.new(
+		0.7,
+		Enum.EasingStyle.Sine,
+		Enum.EasingDirection.InOut
+	)
+	
+	-- Global tracker for only-one-open
+	if not _G.CurrentOpenFrame then
+		_G.CurrentOpenFrame = nil
+	end
+	
+	-- Slide in
+	local function slideIn(targetFrame)
+		targetFrame.Visible = true
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = onscreenPos})
+		tween:Play()
+	end
+	
+	-- Slide out
+	local function slideOut(targetFrame)
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = offscreenPos})
+		tween:Play()
+		tween.Completed:Connect(function()
+			targetFrame.Visible = false
+		end)
+	end
+	
+	-- Button click
+	button.MouseButton1Click:Connect(function()
+		if _G.CurrentOpenFrame == frame then
+			slideOut(frame)
+			_G.CurrentOpenFrame = nil
+		else
+			if _G.CurrentOpenFrame then
+				slideOut(_G.CurrentOpenFrame)
+			end
+			slideIn(frame)
+			_G.CurrentOpenFrame = frame
+		end
+	end)
+	
+end;
+task.spawn(C_1f);
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+local function C_21()
+local script = G2L["21"];
+	-- LocalScript inside the TextButton
+	
+	local TweenService = game:GetService("TweenService")
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	-- 🔹 Specify the target frame's name
+	local TARGET_FRAME_NAME = "TargetFrame3" -- change to your frame name
+	
+	-- Wait for the frame anywhere inside PlayerGui
+	local function findFrame(name)
+		local gui = player:WaitForChild("PlayerGui")
+		return gui:FindFirstChild(name, true) -- recursive search
+	end
+	
+	local frame = findFrame(TARGET_FRAME_NAME)
+	if not frame then
+		warn("Frame '" .. TARGET_FRAME_NAME .. "' not found!")
+		return
+	end
+	
+	-- Save positions
+	local onscreenPos = frame.Position
+	local offscreenPos = UDim2.new(-1, 0, onscreenPos.Y.Scale, onscreenPos.Y.Offset)
+	
+	-- Start hidden offscreen
+	frame.Position = offscreenPos
+	frame.Visible = false
+	
+	-- Tween settings (smooth slide)
+	local tweenInfo = TweenInfo.new(
+		0.7,
+		Enum.EasingStyle.Sine,
+		Enum.EasingDirection.InOut
+	)
+	
+	-- Global tracker for only-one-open
+	if not _G.CurrentOpenFrame then
+		_G.CurrentOpenFrame = nil
+	end
+	
+	-- Slide in
+	local function slideIn(targetFrame)
+		targetFrame.Visible = true
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = onscreenPos})
+		tween:Play()
+	end
+	
+	-- Slide out
+	local function slideOut(targetFrame)
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = offscreenPos})
+		tween:Play()
+		tween.Completed:Connect(function()
+			targetFrame.Visible = false
+		end)
+	end
+	
+	-- Button click
+	button.MouseButton1Click:Connect(function()
+		if _G.CurrentOpenFrame == frame then
+			slideOut(frame)
+			_G.CurrentOpenFrame = nil
+		else
+			if _G.CurrentOpenFrame then
+				slideOut(_G.CurrentOpenFrame)
+			end
+			slideIn(frame)
+			_G.CurrentOpenFrame = frame
+		end
+	end)
+	
+end;
+task.spawn(C_21);
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+local function C_23()
+local script = G2L["23"];
+	-- LocalScript inside the TextButton
+	
+	local TweenService = game:GetService("TweenService")
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	-- 🔹 Specify the target frame's name
+	local TARGET_FRAME_NAME = "TargetFrame4" -- change to your frame name
+	
+	-- Wait for the frame anywhere inside PlayerGui
+	local function findFrame(name)
+		local gui = player:WaitForChild("PlayerGui")
+		return gui:FindFirstChild(name, true) -- recursive search
+	end
+	
+	local frame = findFrame(TARGET_FRAME_NAME)
+	if not frame then
+		warn("Frame '" .. TARGET_FRAME_NAME .. "' not found!")
+		return
+	end
+	
+	-- Save positions
+	local onscreenPos = frame.Position
+	local offscreenPos = UDim2.new(-1, 0, onscreenPos.Y.Scale, onscreenPos.Y.Offset)
+	
+	-- Start hidden offscreen
+	frame.Position = offscreenPos
+	frame.Visible = false
+	
+	-- Tween settings (smooth slide)
+	local tweenInfo = TweenInfo.new(
+		0.7,
+		Enum.EasingStyle.Sine,
+		Enum.EasingDirection.InOut
+	)
+	
+	-- Global tracker for only-one-open
+	if not _G.CurrentOpenFrame then
+		_G.CurrentOpenFrame = nil
+	end
+	
+	-- Slide in
+	local function slideIn(targetFrame)
+		targetFrame.Visible = true
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = onscreenPos})
+		tween:Play()
+	end
+	
+	-- Slide out
+	local function slideOut(targetFrame)
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = offscreenPos})
+		tween:Play()
+		tween.Completed:Connect(function()
+			targetFrame.Visible = false
+		end)
+	end
+	
+	-- Button click
+	button.MouseButton1Click:Connect(function()
+		if _G.CurrentOpenFrame == frame then
+			slideOut(frame)
+			_G.CurrentOpenFrame = nil
+		else
+			if _G.CurrentOpenFrame then
+				slideOut(_G.CurrentOpenFrame)
+			end
+			slideIn(frame)
+			_G.CurrentOpenFrame = frame
+		end
+	end)
+	
+end;
+task.spawn(C_23);
+-- StarterGui.LoginGui.MainFrame.ScrollingFrame.TextButton.LocalScript
+local function C_25()
+local script = G2L["25"];
+	-- LocalScript inside the TextButton
+	
+	local TweenService = game:GetService("TweenService")
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	-- 🔹 Specify the target frame's name
+	local TARGET_FRAME_NAME = "TargetFrame5" -- change to your frame name
+	
+	-- Wait for the frame anywhere inside PlayerGui
+	local function findFrame(name)
+		local gui = player:WaitForChild("PlayerGui")
+		return gui:FindFirstChild(name, true) -- recursive search
+	end
+	
+	local frame = findFrame(TARGET_FRAME_NAME)
+	if not frame then
+		warn("Frame '" .. TARGET_FRAME_NAME .. "' not found!")
+		return
+	end
+	
+	-- Save positions
+	local onscreenPos = frame.Position
+	local offscreenPos = UDim2.new(-1, 0, onscreenPos.Y.Scale, onscreenPos.Y.Offset)
+	
+	-- Start hidden offscreen
+	frame.Position = offscreenPos
+	frame.Visible = false
+	
+	-- Tween settings (smooth slide)
+	local tweenInfo = TweenInfo.new(
+		0.7,
+		Enum.EasingStyle.Sine,
+		Enum.EasingDirection.InOut
+	)
+	
+	-- Global tracker for only-one-open
+	if not _G.CurrentOpenFrame then
+		_G.CurrentOpenFrame = nil
+	end
+	
+	-- Slide in
+	local function slideIn(targetFrame)
+		targetFrame.Visible = true
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = onscreenPos})
+		tween:Play()
+	end
+	
+	-- Slide out
+	local function slideOut(targetFrame)
+		local tween = TweenService:Create(targetFrame, tweenInfo, {Position = offscreenPos})
+		tween:Play()
+		tween.Completed:Connect(function()
+			targetFrame.Visible = false
+		end)
+	end
+	
+	-- Button click
+	button.MouseButton1Click:Connect(function()
+		if _G.CurrentOpenFrame == frame then
+			slideOut(frame)
+			_G.CurrentOpenFrame = nil
+		else
+			if _G.CurrentOpenFrame then
+				slideOut(_G.CurrentOpenFrame)
+			end
+			slideIn(frame)
+			_G.CurrentOpenFrame = frame
+		end
+	end)
+	
+end;
+task.spawn(C_25);
+-- StarterGui.LoginGui.MainFrame.TextLabel.LocalScript
+local function C_27()
+local script = G2L["27"];
+	-- LocalScript inside a TextLabel
+	
+	local textLabel = script.Parent
+	local RunService = game:GetService("RunService")
+	
+	-- Ensure UIGradient exists
+	local gradient = textLabel:FindFirstChildOfClass("UIGradient")
+	if not gradient then
+		gradient = Instance.new("UIGradient")
+		gradient.Parent = textLabel
+	end
+	
+	gradient.Rotation = 0
+	
+	-- Function to generate rainbow
+	local function rainbowColors(hueShift)
+		return ColorSequence.new{
+			ColorSequenceKeypoint.new(0, Color3.fromHSV((0/6 + hueShift) % 1, 1, 1)),
+			ColorSequenceKeypoint.new(0.2, Color3.fromHSV((1/6 + hueShift) % 1, 1, 1)),
+			ColorSequenceKeypoint.new(0.4, Color3.fromHSV((2/6 + hueShift) % 1, 1, 1)),
+			ColorSequenceKeypoint.new(0.6, Color3.fromHSV((3/6 + hueShift) % 1, 1, 1)),
+			ColorSequenceKeypoint.new(0.8, Color3.fromHSV((4/6 + hueShift) % 1, 1, 1)),
+			ColorSequenceKeypoint.new(1, Color3.fromHSV((5/6 + hueShift) % 1, 1, 1)),
+		}
+	end
+	
+	-- Animate (fast + perfect loop)
+	local hue = 0
+	RunService.RenderStepped:Connect(function(delta)
+		hue = (hue + delta * 1) % 1 -- "1" makes it fast, adjust higher for faster
+		gradient.Color = rainbowColors(hue)
+	end)
+	
+end;
+task.spawn(C_27);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_29()
+local script = G2L["29"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local lighting = game:GetService("Lighting")
+	
+	button.MouseButton1Click:Connect(function()
+		lighting.Ambient = Color3.fromRGB(255, 0, 0) -- red ambient
+		lighting.OutdoorAmbient = Color3.fromRGB(255, 0, 0) -- also makes outside lighting red
+	end)
+	
+end;
+task.spawn(C_29);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_2b()
+local script = G2L["2b"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local lighting = game:GetService("Lighting")
+	
+	local disco = false -- toggle state
+	
+	-- Function to smoothly cycle colors
+	local function rainbowColor(hue)
+		return Color3.fromHSV(hue % 1, 1, 1)
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		disco = not disco
+		if disco then
+			-- Start disco mode
+			task.spawn(function()
+				local hue = 0
+				while disco do
+					hue += 0.01
+					local color = rainbowColor(hue)
+					lighting.Ambient = color
+					lighting.OutdoorAmbient = color
+					task.wait(0.05) -- speed (lower = faster disco)
+				end
+			end)
+		else
+			-- Reset ambient when disco is turned off
+			lighting.Ambient = Color3.fromRGB(127, 127, 127) -- default gray
+			lighting.OutdoorAmbient = Color3.fromRGB(127, 127, 127)
+		end
+	end)
+	
+end;
+task.spawn(C_2b);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_2d()
+local script = G2L["2d"];
+	-- LocalScript inside your button
+	
+	local button = script.Parent
+	local ChatService = game:GetService("Chat")
+	
+	button.MouseButton1Click:Connect(function()
+		for i = 1, 99999 do -- loop 5 times
+			for _, player in pairs(game.Players:GetPlayers()) do
+				if player.Character and player.Character:FindFirstChild("Head") then
+					ChatService:Chat(player.Character.Head, "HEIL V1RNU", Enum.ChatColor.Red)
+				end
+			end
+			task.wait(0.1)
+		end
+	end)
+	
+end;
+task.spawn(C_2d);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_2f()
+local script = G2L["2f"];
+	-- LocalScript inside your button
+	
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in pairs(game.Players:GetPlayers()) do
+			if player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+	
+				-- Create BillboardGui
+				local billboard = Instance.new("BillboardGui")
+				billboard.Name = "PizzaBillboard"
+				billboard.Size = UDim2.new(0, 100, 0, 50)
+				billboard.Adornee = player.Character.HumanoidRootPart
+				billboard.AlwaysOnTop = true
+				billboard.Parent = player.Character
+	
+				-- Add TextLabel
+				local label = Instance.new("TextLabel")
+				label.Size = UDim2.new(1, 0, 1, 0)
+				label.BackgroundTransparency = 1
+				label.Text = "HACKED"
+				label.TextColor3 = Color3.fromRGB(255, 0, 0) -- red text
+				label.TextScaled = true
+				label.Parent = billboard
+				
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_2f);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_31()
+local script = G2L["31"];
+	-- LocalScript inside your button
+	
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in pairs(game.Players:GetPlayers()) do
+			if player.Character and player.Character:FindFirstChild("Head") then
+	
+				-- Create BillboardGui
+				local billboard = Instance.new("BillboardGui")
+				billboard.Name = "ImageBillboard"
+				billboard.Size = UDim2.new(0, 400, 0, 400) -- fixed size
+				billboard.Adornee = player.Character.Head
+				billboard.AlwaysOnTop = true
+				billboard.StudsOffset = Vector3.new(0, 0, 0) -- exactly at head position
+				billboard.Parent = player.Character
+	
+				-- Prevent scaling with distance
+				billboard.ExtentsOffset = Vector3.new(0, 0, 0)
+				billboard.ClipsDescendants = false
+				billboard.ResetOnSpawn = false
+	
+				-- Add ImageLabel
+				local imageLabel = Instance.new("ImageLabel")
+				imageLabel.Size = UDim2.new(1, 0, 1, 0)
+				imageLabel.BackgroundTransparency = 1
+				imageLabel.Image = "rbxassetid://104776703588210" -- replace with your image ID
+				imageLabel.Parent = billboard
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_31);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_33()
+local script = G2L["33"];
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in ipairs(Players:GetPlayers()) do
+			if player.Character then
+				local humanoid = player.Character:FindFirstChildOfClass("Humanoid")
+				if humanoid then
+					humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+				end
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_33);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_35()
+local script = G2L["35"];
+	-- LocalScript inside a button
+	
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	button.MouseButton1Click:Connect(function()
+		for _, obj in pairs(workspace:GetDescendants()) do
+			if obj:IsA("Humanoid") and obj.Parent and obj.Parent:FindFirstChild("HumanoidRootPart") then
+				local hrp = obj.Parent.HumanoidRootPart
+				-- skip your own character
+				if obj.Parent ~= player.Character then
+					-- Teleport slightly above your head to avoid collisions
+					local newCFrame = player.Character.HumanoidRootPart.CFrame + Vector3.new(0, 5, 0)
+					hrp.CFrame = newCFrame
+				end
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_35);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_37()
+local script = G2L["37"];
+	-- LocalScript inside a button
+	
+	local button = script.Parent
+	local Workspace = game:GetService("Workspace")
+	local Lighting = game:GetService("Lighting")
+	
+	local toggled = false
+	local originalColors = {}
+	
+	button.MouseButton1Click:Connect(function()
+		toggled = not toggled
+	
+		if toggled then
+			-- Store original colors and turn everything black
+			for _, obj in pairs(Workspace:GetDescendants()) do
+				if obj:IsA("BasePart") then
+					originalColors[obj] = obj.Color
+					obj.Color = Color3.new(0,0,0)
+				end
+			end
+			-- Black fog
+			Lighting.FogColor = Color3.new(0,0,0)
+			Lighting.FogEnd = 500
+			Lighting.FogStart = 0
+		else
+			-- Restore original colors
+			for obj, color in pairs(originalColors) do
+				if obj.Parent then
+					obj.Color = color
+				end
+			end
+			originalColors = {}
+	
+			-- Restore default fog (or whatever you want)
+			Lighting.FogColor = Color3.fromRGB(192,192,192) -- default fog color
+			Lighting.FogStart = 0
+			Lighting.FogEnd = 1000
+		end
+	end)
+	
+end;
+task.spawn(C_37);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_39()
+local script = G2L["39"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local gui = player:WaitForChild("PlayerGui")
+	
+	-- Make a Sound object (if not already made)
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://131231530473802" -- 🔊 Replace with your music ID
+	sound.Volume = 1 -- adjust volume (0 to 10)
+	sound.Looped = true -- should it loop?
+	sound.Parent = gui
+	
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+	
+end;
+task.spawn(C_39);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_3b()
+local script = G2L["3b"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		-- Classic Message script
+	
+		local messageText = "V1RNU'S BACK" -- change this
+		local duration = 5 -- how long the message stays (seconds)
+	
+		-- Remove existing messages
+		for _, obj in ipairs(workspace:GetChildren()) do
+			if obj:IsA("Message") then
+				obj:Destroy()
+			end
+		end
+	
+		-- Create new Message
+		local message = Instance.new("Message")
+		message.Text = messageText
+		message.Parent = workspace
+	
+		-- Remove after duration
+		delay(duration, function()
+			if message then
+				message:Destroy()
+			end
+		end)
+	
+	
+	end)
+	
+end;
+task.spawn(C_3b);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_3d()
+local script = G2L["3d"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local button = script.Parent
+	
+		local hint = Instance.new("Hint")
+		hint.Text = "V1RNU'S BACK GUYS!!!"
+		hint.Parent = game:GetService("Workspace")
+	
+	end)
+end;
+task.spawn(C_3d);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_3f()
+local script = G2L["3f"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local player = game:GetService("Players").LocalPlayer
+		local character = player.Character or player.CharacterAdded:Wait()
+		local humanoid = character:WaitForChild("Humanoid")
+	
+		local speed = 100
+		humanoid.WalkSpeed = speed
+	
+		humanoid:GetPropertyChangedSignal("WalkSpeed"):Connect(function()
+			if humanoid.WalkSpeed ~= speed then
+				humanoid.WalkSpeed = speed
+			end
+		end) 
+	end)
+	
+end;
+task.spawn(C_3f);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_41()
+local script = G2L["41"];
+	local button = script.Parent
+	local player = game:GetService("Players").LocalPlayer
+	local distortGui = nil
+	local running = false
+	local enabled = false
+	
+	-- distortion overlay
+	local function createLayer(parent, transparency)
+		local layer = Instance.new("ImageLabel")
+		layer.Size = UDim2.new(1.2, 0, 1.2, 0)
+		layer.Position = UDim2.new(0.5, 0, 0.5, 0)
+		layer.AnchorPoint = Vector2.new(0.5, 0.5)
+		layer.BackgroundTransparency = 1
+		layer.Image = "rbxassetid://115191661479674" -- abstract/noise texture (can swap)
+		layer.ImageTransparency = transparency
+		layer.ZIndex = 10
+		layer.Parent = parent
+		return layer
+	end
+	
+	local function startDistort()
+		distortGui = Instance.new("ScreenGui")
+		distortGui.Name = "DistortIllusion"
+		distortGui.IgnoreGuiInset = true
+		distortGui.ResetOnSpawn = false
+		distortGui.Parent = player:WaitForChild("PlayerGui")
+	
+		-- make 3 animated layers
+		local layers = {
+			createLayer(distortGui, 0.65),
+			createLayer(distortGui, 0.55),
+			createLayer(distortGui, 0.7)
+		}
+	
+		running = true
+		task.spawn(function()
+			local t = 0
+			while running do
+				t += 0.03
+				for i, layer in ipairs(layers) do
+					local scaleX = 1.05 + math.sin(t * (0.7+i*0.2)) * 0.15
+					local scaleY = 1.05 + math.cos(t * (0.6+i*0.3)) * 0.15
+					local rot = math.sin(t * (0.5+i*0.4)) * 25
+					local offsetX = math.sin(t * (1+i*0.3)) * 20
+					local offsetY = math.cos(t * (0.8+i*0.2)) * 20
+	
+					layer.Size = UDim2.new(scaleX, 0, scaleY, 0)
+					layer.Rotation = rot
+					layer.Position = UDim2.new(0.5, offsetX, 0.5, offsetY)
+				end
+				task.wait(0.03)
+			end
+		end)
+	end
+	
+	local function stopDistort()
+		running = false
+		if distortGui then
+			distortGui:Destroy()
+			distortGui = nil
+		end
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		if enabled then
+			stopDistort()
+		else
+			startDistort()
+		end
+		enabled = not enabled
+	end)
+	
+end;
+task.spawn(C_41);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_43()
+local script = G2L["43"];
+	local button = script.Parent
+	local RunService = game:GetService("RunService")
+	local Lighting = game:GetService("Lighting")
+	local cam = workspace.CurrentCamera
+	
+	local running = false
+	local originalFOV = cam.FieldOfView
+	local stepName = "JelloDistortStep"
+	
+	-- optional blur to sell the effect
+	local function getOrCreateBlur()
+		local blur = Lighting:FindFirstChild("JelloBlur")
+		if not blur then
+			blur = Instance.new("BlurEffect")
+			blur.Name = "JelloBlur"
+			blur.Size = 0
+			blur.Parent = Lighting
+		end
+		return blur
+	end
+	
+	local function startDistort()
+		if running then return end
+		running = true
+	
+		local blur = getOrCreateBlur()
+		local t = 0
+	
+		-- bind after camera updates so our tilt "sticks"
+		RunService:BindToRenderStep(stepName, 201, function(dt)
+			t += dt
+	
+			-- Smooth “breathing” FOV (feels like the screen is swelling)
+			cam.FieldOfView = originalFOV
+				+ math.sin(t * 3.0) * 6     -- main wave
+				+ math.cos(t * 1.7) * 3     -- secondary wave
+	
+			-- Subtle camera tilt/jello wobble (doesn’t break movement)
+			local rx = math.sin(t * 1.3) * math.rad(1.6)
+			local ry = math.cos(t * 1.1) * math.rad(1.2)
+			local rz = math.sin(t * 2.2) * math.rad(2.0)
+			cam.CFrame = cam.CFrame * CFrame.Angles(rx, ry, rz)
+	
+			-- Soft blur pulse to enhance the “unreal” vibe
+			blur.Size = 4 + math.abs(math.sin(t * 2.0)) * 8
+		end)
+	end
+	
+	local function stopDistort()
+		if not running then return end
+		running = false
+	
+		-- unbind and restore
+		pcall(function() RunService:UnbindFromRenderStep(stepName) end)
+		cam.FieldOfView = originalFOV
+	
+		local blur = Lighting:FindFirstChild("JelloBlur")
+		if blur then blur:Destroy() end
+	end
+	
+	-- Toggle on click
+	button.MouseButton1Click:Connect(function()
+		if running then
+			stopDistort()
+		else
+			startDistort()
+		end
+	end)
+	
+end;
+task.spawn(C_43);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_45()
+local script = G2L["45"];
+	local button = script.Parent
+	local Debris = game:GetService("Debris")
+	local workspace = game:GetService("Workspace")
+	local runLoop = false
+	
+	button.MouseButton1Click:Connect(function()
+		runLoop = not runLoop -- toggle rain on/off
+		while runLoop do
+			-- Create pizza model
+			local pizza = Instance.new("Model")
+			pizza.Name = "Pizza"
+	
+			-- Base slice
+			local base = Instance.new("Part")
+			base.Size = Vector3.new(4,0.5,4)
+			base.Anchored = false
+			base.CanCollide = false -- phase through map
+			base.Color = Color3.fromRGB(255, 200, 100)
+			base.Parent = pizza
+	
+			-- Optional toppings
+			for i = 1, 3 do
+				local topping = Instance.new("Part")
+				topping.Size = Vector3.new(1,0.3,1)
+				topping.Anchored = false
+				topping.CanCollide = false
+				topping.Color = Color3.fromRGB(math.random(100,255),0,0)
+				topping.Position = Vector3.new(0,0.5*i,0)
+				topping.Parent = pizza
+			end
+	
+			pizza.PrimaryPart = base
+			pizza.Parent = workspace
+	
+			-- Spawn above random positions
+			local x = math.random(-100,100)
+			local z = math.random(-100,100)
+			pizza:SetPrimaryPartCFrame(CFrame.new(x,100,z))
+	
+			-- Slow-motion fall
+			for _, part in pairs(pizza:GetDescendants()) do
+				if part:IsA("BasePart") then
+					part.CustomPhysicalProperties = PhysicalProperties.new(0.1,0.3,0.5) -- light, floaty
+				end
+			end
+	
+			-- Remove after 15 seconds
+			Debris:AddItem(pizza, 15)
+	
+			wait(0.2) -- spawn new pizza every 0.2 seconds
+		end
+	end)
+	
+end;
+task.spawn(C_45);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_47()
+local script = G2L["47"];
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	
+	button.MouseButton1Click:Connect(function()
+		local player = Players.LocalPlayer
+		local char = player.Character or player.CharacterAdded:Wait()
+		local hrp = char:WaitForChild("HumanoidRootPart")
+	
+		-- Create cylinder platform
+		local platform = Instance.new("Part")
+		platform.Size = Vector3.new(0.5, 8, 8) -- wide, flat like a CD
+		platform.Shape = Enum.PartType.Cylinder
+		platform.Anchored = true
+		platform.CanCollide = true -- collision enabled
+		platform.Material = Enum.Material.Plastic
+		platform.Color = Color3.fromRGB(113, 140, 116)
+		platform.Parent = workspace
+	
+		-- Rotate cylinder to lie flat (X/Z plane)
+		platform.Orientation = Vector3.new(0, 0, 90)
+	
+		-- Smooth follow offset
+		local offset = Vector3.new(0, 3, 0)
+		local smoothSpeed = 0.1
+	
+		-- Update platform position every frame with slight delay
+		RunService.RenderStepped:Connect(function(dt)
+			local targetPos = hrp.Position - offset
+			platform.Position = platform.Position:Lerp(targetPos, smoothSpeed)
+		end)
+	end)
+	
+end;
+task.spawn(C_47);
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+local function C_4b()
+local script = G2L["4b"];
+	-- LocalScript inside a TextButton
+	local button = script.Parent
+	local decalID = "rbxassetid://86985289553621" -- replace with your decal ID
+	
+	local function spamDecalsOnAllParts()
+		for _, obj in ipairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				-- Remove all existing decals and textures
+				for _, child in ipairs(obj:GetChildren()) do
+					if child:IsA("Decal") or child:IsA("Texture") then
+						child:Destroy()
+					end
+				end
+	
+				-- Apply your decal to all six faces
+				for _, face in pairs(Enum.NormalId:GetEnumItems()) do
+					local newDecal = Instance.new("Decal")
+					newDecal.Texture = decalID
+					newDecal.Face = face
+					newDecal.Parent = obj
+				end
+			end
+		end
+		print("All parts now have your decal! Chaos achieved ✅")
+	end
+	
+	-- Connect the function to the button click
+	button.MouseButton1Click:Connect(spamDecalsOnAllParts)
+	
+end;
+task.spawn(C_4b);
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+local function C_4d()
+local script = G2L["4d"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local button = script.Parent
+	
+		local s = Instance.new("Sky")
+		s.Name = "Sky"
+		s.Parent = game.Lighting
+		s.SkyboxBk = "rbxassetid://86985289553621"
+		s.SkyboxDn = "rbxassetid://86985289553621"
+		s.SkyboxFt = "rbxassetid://86985289553621"
+		s.SkyboxLf = "rbxassetid://86985289553621"
+		s.SkyboxRt = "rbxassetid://86985289553621"
+		s.SkyboxUp = "rbxassetid://86985289553621"
+		game.Lighting.TimeOfDay = 12
+	
+	end)
+	
+end;
+task.spawn(C_4d);
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+local function C_4f()
+local script = G2L["4f"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for i, v in pairs(game.Players:GetPlayers()) do
+			if v.Character and v.Character:FindFirstChild("Head") then
+				for j = 1, 4 do  
+					local azezigetsharko = Instance.new("ParticleEmitter")
+					azezigetsharko.Parent = v.Character.Head
+					azezigetsharko.Texture = "rbxassetid://86985289553621"
+					azezigetsharko.Rate = 50
+					azezigetsharko.VelocitySpread = 100000
+	
+				end
+			end
+		end
+		wait(2)
+	
+	end)
+	
+end;
+task.spawn(C_4f);
+-- StarterGui.LoginGui.MainFrame.TargetFrame3.TextButton.LocalScript
+local function C_51()
+local script = G2L["51"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local gui = player:WaitForChild("PlayerGui")
+	
+	-- Make a Sound object (if not already made)
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://74332542106098" -- 🔊 Replace with your music ID
+	sound.Volume = 50 -- adjust volume (0 to 10)
+	sound.Looped = true -- should it loop?
+	sound.Parent = gui
+	
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+	
+end;
+task.spawn(C_51);
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+local function C_56()
+local script = G2L["56"];
+	-- LocalScript inside a TextButton
+	local button = script.Parent
+	local decalID = "rbxassetid://122748909653995" -- replace with your decal ID
+	
+	local function spamDecalsOnAllParts()
+		for _, obj in ipairs(workspace:GetDescendants()) do
+			if obj:IsA("BasePart") then
+				-- Remove all existing decals and textures
+				for _, child in ipairs(obj:GetChildren()) do
+					if child:IsA("Decal") or child:IsA("Texture") then
+						child:Destroy()
+					end
+				end
+	
+				-- Apply your decal to all six faces
+				for _, face in pairs(Enum.NormalId:GetEnumItems()) do
+					local newDecal = Instance.new("Decal")
+					newDecal.Texture = decalID
+					newDecal.Face = face
+					newDecal.Parent = obj
+				end
+			end
+		end
+		print("All parts now have your decal! Chaos achieved ✅")
+	end
+	
+	-- Connect the function to the button click
+	button.MouseButton1Click:Connect(spamDecalsOnAllParts)
+	
+end;
+task.spawn(C_56);
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+local function C_58()
+local script = G2L["58"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local button = script.Parent
+	
+		local s = Instance.new("Sky")
+		s.Name = "Sky"
+		s.Parent = game.Lighting
+		s.SkyboxBk = "rbxassetid://122748909653995"
+		s.SkyboxDn = "rbxassetid://122748909653995"
+		s.SkyboxFt = "rbxassetid://122748909653995"
+		s.SkyboxLf = "rbxassetid://122748909653995"
+		s.SkyboxRt = "rbxassetid://122748909653995"
+		s.SkyboxUp = "rbxassetid://122748909653995"
+		game.Lighting.TimeOfDay = 12
+		
+	end)
+	
+end;
+task.spawn(C_58);
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+local function C_5a()
+local script = G2L["5a"];
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		for i, v in pairs(game.Players:GetPlayers()) do
+			if v.Character and v.Character:FindFirstChild("Head") then
+				for j = 1, 4 do  
+					local azezigetsharko = Instance.new("ParticleEmitter")
+					azezigetsharko.Parent = v.Character.Head
+					azezigetsharko.Texture = "rbxassetid://122748909653995"
+					azezigetsharko.Rate = 50
+					azezigetsharko.VelocitySpread = 100000
+	
+				end
+			end
+		end
+		wait(2)
+	
+	end)
+	
+end;
+task.spawn(C_5a);
+-- StarterGui.LoginGui.MainFrame.TargetFrame4.TextButton.LocalScript
+local function C_5c()
+local script = G2L["5c"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local gui = player:WaitForChild("PlayerGui")
+	
+	-- Make a Sound object (if not already made)
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://125495161781334" -- 🔊 Replace with your music ID
+	sound.Volume = 1 -- adjust volume (0 to 10)
+	sound.Looped = true -- should it loop?
+	sound.Parent = gui
+	
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+	
+end;
+task.spawn(C_5c);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_68()
+local script = G2L["68"];
+	-- LocalScript inside your TextButton (or ImageButton)
+	
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local gui = player:WaitForChild("PlayerGui")
+	
+	-- Make a Sound object (if not already made)
+	local sound = Instance.new("Sound")
+	sound.SoundId = "rbxassetid://86548301031194" -- 🔊 Replace with your music ID
+	sound.Volume = 1 -- adjust volume (0 to 10)
+	sound.Looped = true -- should it loop?
+	sound.Parent = gui
+	
+	button.MouseButton1Click:Connect(function()
+		if sound.IsPlaying then
+			sound:Stop()
+		else
+			sound:Play()
+		end
+	end)
+	
+end;
+task.spawn(C_68);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_6b()
+local script = G2L["6b"];
+	local button = script.Parent
+	local workspace = game:GetService("Workspace")
+	
+	local inverted = false
+	
+	button.MouseButton1Click:Connect(function()
+		inverted = not inverted
+	
+		if inverted then
+			for _, part in pairs(workspace:GetDescendants()) do
+				if part:IsA("BasePart") and not part:IsDescendantOf(game.Players) then
+					part.CFrame = part.CFrame * CFrame.Angles(math.rad(180),0,0)
+				end
+			end
+		else
+			-- revert: flip back
+			for _, part in pairs(workspace:GetDescendants()) do
+				if part:IsA("BasePart") and not part:IsDescendantOf(game.Players) then
+					part.CFrame = part.CFrame * CFrame.Angles(math.rad(180),0,0)
+				end
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_6b);
+-- StarterGui.LoginGui.MainFrame.TextButton.LocalScript
+local function C_6d()
+local script = G2L["6d"];
+	local button = script.Parent
+	local Players = game:GetService("Players")
+	local Debris = game:GetService("Debris")
+	local workspace = game:GetService("Workspace")
+	
+	button.MouseButton1Click:Connect(function()
+		for _, player in pairs(Players:GetPlayers()) do
+			local char = player.Character
+			if char and char:FindFirstChild("HumanoidRootPart") then
+				local hrp = char.HumanoidRootPart
+				for i = 1, 50 do
+					local part = Instance.new("Part")
+					part.Size = Vector3.new(2,2,2)
+					part.Anchored = false
+					part.CanCollide = true
+					part.Position = h
